@@ -1,23 +1,43 @@
-ROUGHLITE
+# ROUGHLITE
 
-A rough, zero-dependency terminal roguelite inspired by Candy Box 2, built from scratch in pure Python 3.14 and packaged as a standalone Windows executable.
+> A *rough*, zero-dependency terminal roguelite inspired by **Candy Box 2**, built from scratch in pure **Python 3.14** and packaged as a standalone Windows executable.
 
-Overview
+![Python](https://shields.io)
+![Dependencies](https://shields.io)
+![Platform](https://shields.io)
 
-Roughlite is an ASCII dungeon-crawling roguelite featuring mouse-driven UI, procedural tree-based cave generation, a dynamic tunnel minimap, and persistent meta-progression. Every system—from the layout engine and reactive signals to WinAPI mouse input—is written from scratch using only the Python standard library.
+## Overview
 
-Key Technical Features
+**Roughlite** is an ASCII dungeon-crawling roguelite featuring mouse-driven UI, procedural tree-based cave generation, a dynamic tunnel minimap, and persistent meta-progression. Every system—from the layout engine and reactive signals to WinAPI mouse input—is written from scratch using only the Python standard library.
 
-• Custom Terminal UI Engine (lib/ui.py): Responsive layout (UDim, UDim2, AnchorPoint), double-buffered true-color RGB rendering via ANSI escape codes, Z-index sorting, rounded Unicode borders, and ASCII sprite transparency.
-• Reactive State & Signals (lib/react.py, lib/event.py): Strongly typed variadic generic events (Event[*T]), reactive Source[T] primitives, and custom Property[T] descriptors for automatic UI re-renders.
-• Native WinAPI Input (services/input_service.py): Direct console input polling via ctypes (ReadConsoleInputW) for mouse hover, clicks, and keyboard handling.
-• Procedural Cave & Meta-Progression (app/): Tree-based cave exploration with distance-scaled encounters, a 5×5 tunnel radar minimap with fog of war, and persistent shop upgrades with XOR + Base64 encrypted auto-saves (save.dat).
+## Key Technical Features
 
-Project Structure
+* **Custom Terminal UI Engine (`lib/ui.py`):** Responsive layout (`UDim`, `UDim2`, `AnchorPoint`), double-buffered true-color RGB rendering via ANSI escape codes, Z-index sorting, rounded Unicode borders, and ASCII sprite transparency.
+* **Reactive State & Signals (`lib/react.py`, `lib/event.py`):** Strongly typed variadic generic events (`Event[*T]`), reactive `Source[T]` primitives, and custom `Property[T]` descriptors for automatic UI re-renders.
+* **Native WinAPI Input (`services/input_service.py`):** Direct console input polling via `ctypes` (`ReadConsoleInputW`) for mouse hover, clicks, and keyboard handling.
+* **Procedural Cave & Meta-Progression (`app/`):** Tree-based cave exploration with distance-scaled encounters, a 5×5 tunnel radar minimap with fog of war, and persistent shop upgrades with XOR + Base64 encrypted auto-saves (`save.dat`).
 
-Показать код
-Скачать диаграмму в формате SVG
+## Project Structure
 
-How to Run
+```text
+roughlite/
+├── app/
+│   ├── main.py          # Entry point & main game loop
+│   ├── menu.py          # Title screen
+│   ├── hub_menu.py      # Wanderer's Base (hub)
+│   ├── cave_scene.py    # Dungeon exploration & minimap UI
+│   ├── dungeon.py       # Tree-based procedural cave generator
+│   ├── shop_menu.py     # Persistent upgrade shop
+│   └── player.py        # Reactive player state & encrypted save system
+├── lib/
+│   ├── ui.py            # Console UI framework & screen buffer
+│   ├── react.py         # Reactive Source & Effect implementation
+│   ├── event.py         # Generic event/signal system
+│   └── vector.py        # 2D vector math
+└── services/
+    └── input_service.py # WinAPI mouse & keyboard listener
+```
 
-No Python installation or dependencies required—just download and run Roughlite.exe.
+## How to Run
+
+No Python installation or dependencies required—just download and run **`Roughlite.exe`**.
