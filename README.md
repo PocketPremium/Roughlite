@@ -38,6 +38,6 @@ roughlite/
     └── input_service.py # WinAPI mouse & keyboard listener
 ```
 
-## How to Run
+## How to Run 
 
 No Python installation or dependencies required—just download and run **`Roughlite.exe`**.
