@@ -2,9 +2,9 @@
 
 > A *rough*, zero-dependency terminal roguelite inspired by **Candy Box 2**, built from scratch in pure **Python 3.14** and packaged as a standalone Windows executable.
 
-![Python](https://shields.io)
-![Dependencies](https://shields.io)
-![Platform](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3.14+-blue?logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/Dependencies-Zero-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 
 ## Overview
 
